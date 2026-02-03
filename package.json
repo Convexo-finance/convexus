@@ -24,7 +24,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^0.511.0",
-    "next": "14.2.4",
+    "next": "14.2.35",
     "permissionless": "^0.2.52",
     "qr-scanner": "^1.4.2",
     "qrcode": "^1.5.4",
